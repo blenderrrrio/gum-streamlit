@@ -1,0 +1,14 @@
+# Игнорировать временные файлы, данные и скрытые папки
+*.pyc
+__pycache__/
+.DS_Store
+.env
+*.env
+items_async.csv
+.idea/
+.vscode/
+*.log
+*.bak
+*.tmp
+# Игнорировать скрытые файлы Windows
+Thumbs.db
